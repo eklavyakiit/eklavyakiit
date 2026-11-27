@@ -4,7 +4,7 @@
   <p>Computer Science &amp; Engineering at KIIT</p>
 </div>
 
-## Selected projects
+## Featured projects
 
 ### [Distributed File Storage System](https://github.com/eklavyakiit/distributed-file-storage-system)
 
@@ -18,4 +18,4 @@ A peer-to-peer storage system in Go. Nodes address files by their SHA-256 hash, 
 
 ## What I’m learning
 
-Building backend services in **Go** and studying how networks, operating systems, and databases work. I practice data structures and algorithms in **C++**.
+Building backend services and exploring how to build and program intelligent system using AI with my knack of CS fundamentals.
