@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Eklavya Kumar</h1>
-  <p><strong>Backend engineering · Distributed systems</strong></p>
+  <p><strong>Backend engineer · Applied AI Engineer</strong></p>
   <p>Computer Science &amp; Engineering at KIIT</p>
 </div>
 
