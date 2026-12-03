@@ -10,6 +10,10 @@
 
 A peer-to-peer storage system in Go. Nodes address files by their SHA-256 hash, replicate them over TCP, and serve uploads and downloads over HTTP.
 
+### [AI Resume Screener](https://github.com/eklavyakiit/ai-resume-screener)
+
+An educational Python LLM pipeline that extracts job requirements and resumes into validated Pydantic schemas, processes PDF/DOCX documents in batches, and generates structured skills-fit reports using the Groq API.
+
 | Project | What it explores |
 | :--- | :--- |
 | [Movie REST API](https://github.com/eklavyakiit/movie-crud-api) | HTTP routing, JSON request handling, and in-memory CRUD in Go |
