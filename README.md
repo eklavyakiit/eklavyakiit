@@ -1,6 +1,8 @@
 # Eklavya Kumar
 
-Computer Science undergraduate at KIIT. I build backend systems in Go and work on applied AI in Python.
+Computer Science undergraduate at KIIT. I build backend systems and work on applied AI systems like RAG, MCP and other Agentic AI applications.
+
+I am proficient in C/C++, Python, Go and SQL and working on Machine Learning and Image Processing as of now
 
 - [Tatkal](https://github.com/eklavyakiit/tatkal) — Train booking simulator with concurrent seat holds and PostgreSQL transactions.
 - [ATLAS](https://github.com/eklavyakiit/ATLAS) — Codebase intelligence with dependency graphs and hybrid retrieval.
