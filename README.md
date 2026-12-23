@@ -34,8 +34,3 @@ Currently exploring agentic AI, machine learning, image processing and scalable 
 | [**Atlas**](https://github.com/eklavyakiit/ATLAS) | Hybrid GraphRAG engine for understanding codebases, tracing dependencies and analyzing change impact. |
 | [**Distributed File Storage**](https://github.com/eklavyakiit/distributed-file-storage-system) | Peer-to-peer file storage in Go over TCP and HTTP. |
 
-### GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eklavyakiit&theme=github-compact&hide_border=true&hide_title=true" alt="GitHub contribution activity graph" width="100%">
-</p>
