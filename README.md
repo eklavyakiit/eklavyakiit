@@ -33,4 +33,5 @@ Currently exploring agentic AI, machine learning, image processing and scalable 
 | [**Tatkal**](https://github.com/eklavyakiit/tatkal) | Railway booking backend with concurrent seat reservations, PostgreSQL transactions and authentication. |
 | [**Atlas**](https://github.com/eklavyakiit/ATLAS) | Hybrid GraphRAG engine for understanding codebases, tracing dependencies and analyzing change impact. |
 | [**Distributed File Storage**](https://github.com/eklavyakiit/distributed-file-storage-system) | Peer-to-peer file storage in Go over TCP and HTTP. |
+| [**Relay**](https://github.com/eklavyakiit/relay) | AI workflow automation platform that turns natural-language instructions into editable graphs with scheduled execution, human approvals and MCP integrations. |
 
